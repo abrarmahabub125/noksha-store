@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798299946180,
+      "tag": "0000_create_noksha_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798358249075,
+      "tag": "0001_persist_shopping_sessions",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798516589043,
+      "tag": "0002_start_orders_pending",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798516659986,
+      "tag": "0003_owner_order_management",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798516687842,
+      "tag": "0004_grant_noksha_owner",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798632000000,
+      "tag": "0005_remove_owner_order_management",
+      "breakpoints": true
+    }
+  ]
+}

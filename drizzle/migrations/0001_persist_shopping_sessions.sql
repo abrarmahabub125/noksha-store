@@ -1,0 +1,1 @@
+CREATE TABLE public.shopping_sessions (owner_key text PRIMARY KEY, cart jsonb NOT NULL DEFAULT '[]'::jsonb, wishlist jsonb NOT NULL DEFAULT '[]'::jsonb, updated_at timestamptz NOT NULL DEFAULT now()); GRANT ALL ON public.shopping_sessions TO service_role; ALTER TABLE public.shopping_sessions ENABLE ROW LEVEL SECURITY;
